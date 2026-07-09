@@ -1,0 +1,42 @@
+{
+    /***********************************
+*  下面为matlab编译环境配置
+***********************************/
+
+    "matlab.mlintpath": "D:/tools_app/MATLAB/R2024b/bin/win64/mlint.exe",
+    "matlab.matlabpath": "D:/tools_app/MATLAB/R2024b/bin/win64/MATLAB.exe",
+    "matlab.linterEncoding": "gb2312",
+
+    "code-runner.executorMap": {
+        "matlab":"cd $dir && matlab -nosplash -nodesktop -r $fileNameWithoutExt",
+    },
+    
+
+    "files.associations": {
+        "*.m":"matlab",
+    },
+
+    "code-runner.runInTerminal": true,
+
+    "[matlab]": {
+        "files.encoding": "gb2312",
+    },
+    
+    "files.autoGuessEncoding": true,
+    "workbench.colorTheme": "One Dark Pro Darker",
+    "workbench.iconTheme": "vscode-icons",
+    "search.smartCase": true,
+    "editor.suggestSelection": "first",
+    "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+    "files.autoSave": "afterDelay",
+    "terminal.integrated.commandsToSkipShell": [
+        "language-julia.interrupt"
+    ],
+    "julia.symbolCacheDownload": true,
+    "tabnine.experimentalAutoImports": true,
+    "vsicons.dontShowNewVersionMessage": true,
+    "editor.fontFamily": "Cascadia Code, 'Courier New', monospace",
+    "security.workspace.trust.enabled": false,
+    "editor.fontSize": 13,
+
+}

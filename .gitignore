@@ -1,0 +1,27 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+
+# Scratch / temp files
+tempCodeRunnerFile.py
+
+# Output
+*.png_out
+*.jpg_out
